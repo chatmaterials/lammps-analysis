@@ -1,5 +1,7 @@
 # lammps-analysis
 
+[![CI](https://img.shields.io/github/actions/workflow/status/chatmaterials/lammps-analysis/ci.yml?branch=main&label=CI)](https://github.com/chatmaterials/lammps-analysis/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/chatmaterials/lammps-analysis?display_name=tag)](https://github.com/chatmaterials/lammps-analysis/releases)
+
 Standalone skill for post-run LAMMPS result analysis and multi-run comparison.
 
 ## Install
