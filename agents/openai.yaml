@@ -1,0 +1,5 @@
+interface:
+  display_name: "LAMMPS Analysis"
+  short_description: "Analyze and compare LAMMPS result directories"
+  brand_color: "#B91C1C"
+  default_prompt: "Use $lammps-analysis to analyze or compare LAMMPS result directories."
